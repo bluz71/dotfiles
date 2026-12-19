@@ -70,12 +70,6 @@ map({ "n", "x" }, ";", ":")
 map("x", ".", ":normal .<CR>")
 -- U for redo, the opposite of u for undo.
 map("n", "U", "<C-r>")
--- 'qq' starts and stops a macro recording ('m' register).
-map("n", "qq", "len(reg_recording()) > 0 ? 'q' : 'qm'", expr_opts)
--- Q runs the macro from the 'm' register.
-map("n", "Q", "@m")
--- Execute macro 'm' over the visual selection.
-map("x", "Q", ":'<,'> :normal @m<CR>")
 -- Map 'p' to 'P' in visual mode since 'P' will never yank the pasted-over-text
 -- into the unnamed register.
 map("x", "p", "P")
@@ -135,8 +129,6 @@ map("n", "<Right>", "<Nop>")
 map("i", "<C-v>", "<C-r>+")
 -- Begin a new line above the current cursor position.
 map("i", "<C-u>", "<C-o>O")
--- Fix syntax and redraw the screen.
-map("n", "<C-l>", ":TSBufDisable highlight<CR>:TSBufEnable highlight<CR>:redraw<CR>")
 -- Clone line and comment it out.
 map("n", "ycc", "yygccp", { remap = true })
 -- Clone paragraph.

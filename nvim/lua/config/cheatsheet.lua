@@ -37,12 +37,9 @@ cheatsheet.setup({
     },
     ["Helper Mappings"] = {
       { "Redo change", "U" },
-      { "Start & stop macro", "qq" },
-      { "Replay macro", "Q" },
       { "Virtual insert", "‹Ctrl-q›" },
       { "Insert from clipboard", "‹Ctrl-v›" },
       { "Open a new line above", "‹Ctrl-u›" },
-      { "Fix syntax & redraw", "‹Ctrl-l›" },
       { "Clone line & comment out", "ycc" },
       { "Clone paragraph", "cp" },
       { "Format paragraph", "qp" },

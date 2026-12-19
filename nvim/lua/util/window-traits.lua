@@ -22,16 +22,16 @@ M.activity = function(active)
   if active then -- Active window
     local ft = buf_get_option(0, "filetype")
     if ft == "lua" then
-      opt_local.colorcolumn = { 101, 102 }
+      opt_local.colorcolumn = { "101", "102" }
     elseif ft == "eruby" then
-      opt_local.colorcolumn = { 121, 122 }
+      opt_local.colorcolumn = { "121", "122" }
     else
-      opt_local.colorcolumn = { 81, 82 }
+      opt_local.colorcolumn = { "81", "82" }
     end
     opt_local.cursorline = true
     opt_local.relativenumber = true
   else -- Inactive window
-    opt_local.colorcolumn = { 0 }
+    opt_local.colorcolumn = "0"
     opt_local.cursorline = false
     opt_local.relativenumber = false
   end

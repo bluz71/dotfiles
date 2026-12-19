@@ -23,7 +23,7 @@ if not vim.env.SSH_CONNECTION then
   -- Note, SSH connections will use OSC 52 copy.
 end
 opt.cmdheight = 1
-opt.colorcolumn = { 81, 82 } -- Highlight 81 and 82 columns
+opt.colorcolumn = { "81", "82" } -- Highlight 81 and 82 columns
 opt.conceallevel = 0 -- Always show text normally
 opt.complete = { ".^15", "w^15", "b^15" } -- Sources for completion
 opt.completeopt = { "menuone", "noselect" } -- Completion behavior
