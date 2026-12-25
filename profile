@@ -1,5 +1,5 @@
 # Prefer light GTK theme, for example gThumb.
-export GTK_THEME=Mint-Y-Blue:light
+export GTK_THEME=Mint-Y-Blue
 # Qt text scaling factor.
 export QT_AUTO_SCREEN_SCALE_FACTOR=1
 export QT_SCALE_FACTOR=1
