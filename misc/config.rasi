@@ -13,8 +13,8 @@ configuration {
 }
 
 window { 
-  border-color: #3a3a3a;
-  border-radius: 16px;
+  border-color: #303030;
+  border-radius: 24px;
   orientation: vertical;
   width: 20%;
 }
@@ -30,11 +30,11 @@ mainbox {
 * {
   bg: #212121;
   background-color: @bg;
-  border: 1;
+  border: 2px;
 }
 
 element {
-  border-radius: 5px;
+  border-radius: 10px;
   padding: 12 12;
   text-color: #e4e4e4;
 }
