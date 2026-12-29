@@ -1,6 +1,12 @@
 @theme "/dev/null"
 
 //-------------------------------------------------------------------------
+// Note:
+//  In X11 with 150% scaling run as:     rofi -show drun -dpi 1
+//  In Wayland with 150% scaling run as: rofi -show drun -dpi 109
+//-------------------------------------------------------------------------
+
+//-------------------------------------------------------------------------
 // Layout
 //-------------------------------------------------------------------------
 
@@ -14,7 +20,7 @@ configuration {
 
 window { 
   border-color: #303030;
-  border-radius: 24px;
+  border-radius: 0.55em;
   orientation: vertical;
   width: 20%;
 }
@@ -30,12 +36,12 @@ mainbox {
 * {
   bg: #212121;
   background-color: @bg;
-  border: 2px;
+  border: 0.06em;
 }
 
 element {
-  border-radius: 10px;
-  padding: 12 12;
+  border-radius: 0.23em;
+  padding: 0.27em 0.27em;
   text-color: #e4e4e4;
 }
 
@@ -47,8 +53,8 @@ element selected {
 element-icon {
   alignment: vertical;
   background-color: inherit;
-  padding: 0 16 0 12;
-  size: 48px;
+  padding: 0 0.36em 0 0.27em;
+  size: 1.1em;
 }
 
 element-text {
@@ -57,23 +63,23 @@ element-text {
 }
 
 entry {
-  padding: 11 6 0 0;
+  padding: 0.25em 0.14em 0 0;
   text-color: #e4e4e4;
 }
 
 inputbar {
-  padding: 10 0 0;
+  padding: 0.23em 0 0;
 } 
 
 listview {
-  border: 0 10 6 10;
+  border: 0 0.23em 0.14em 0.23em;
   columns: 1;
   lines: 15;
-  padding: 8 0;
+  padding: 0.18em 0;
 }
 
 prompt {
   font: "Maple Mono Normal NL SemiBold 11.5";	
-  padding: 10 6 0 10;
+  padding: 0.23em 0.14em 0 0.23em;
   text-color: #80a0ff;
 }
