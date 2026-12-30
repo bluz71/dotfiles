@@ -11,8 +11,8 @@
 //-------------------------------------------------------------------------
 
 configuration {
-  display-drun: "Launch:";
-  display-window: "Window:";
+  display-drun: "❯";
+  display-window: "❯";
   drun-display-format: "{name}";
   font: "Maple Mono Normal NL Regular 11";	
   show-icons: true;
@@ -63,12 +63,15 @@ element-text {
 }
 
 entry {
+  placeholder: "Search...";
+  placeholder-color: #4e4e4e;
   padding: 0.25em 0.14em 0 0;
   text-color: #e4e4e4;
 }
 
 inputbar {
   padding: 0.23em 0 0;
+  margin: 0em 0em 0.3em 0em;
 } 
 
 listview {
@@ -79,7 +82,7 @@ listview {
 }
 
 prompt {
-  font: "Maple Mono Normal NL SemiBold 11.5";	
-  padding: 0.23em 0.14em 0 0.23em;
+  font: "Maple Mono Normal NL Regular 12.5";	
+  padding: 0.20em 0.15em 0 0.20em;
   text-color: #80a0ff;
 }
