@@ -63,9 +63,13 @@ element-text {
 }
 
 entry {
-  placeholder: "Search...";
+  blink: false;
+  cursor-width: 2px;
+  // cursor-width: 1px;     << Wayland
+  // cursor-color: #c0c0c0; << Wayland
   placeholder-color: #4e4e4e;
   padding: 0.25em 0.14em 0 0;
+  placeholder: " Search...";
   text-color: #e4e4e4;
 }
 
@@ -83,6 +87,7 @@ listview {
 
 prompt {
   font: "Maple Mono Normal NL Regular 12.5";	
-  padding: 0.20em 0.15em 0 0.20em;
+  padding: 0.2em 0.15em 0 0.2em;
+  // padding: 0.15em 0.15em 0 0.2em; << Wayland
   text-color: #80a0ff;
 }
