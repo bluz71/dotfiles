@@ -55,10 +55,9 @@ bold = { family = "Iosevka Custom", style = "Regular" }
 glyph_offset = { x = 0, y = 0 }
 italic = { family = "Iosevka Custom", style = "Italic" }
 normal = { family = "Iosevka Custom", style = "Regular" }
-# offset = { x = 0, y = 1 } << Wayland
-# size = 13.4               << Wayland
 offset = { x = 0, y = 0 }
 size = 11.5
+# size = 13.4 << Wayland
 
 [keyboard]
 bindings = [
@@ -92,6 +91,6 @@ program = "/bin/fish"
 [window]
 decorations_theme_variant = "Dark"
 dimensions = { columns = 92, lines = 57 }
+dynamic_padding = true
 dynamic_title = false
-# padding = { x = 4, y = 0 } << Wayland
-padding = { x = 4, y = 2 }
+padding = { x = 4, y = 0 }
