@@ -93,4 +93,4 @@ decorations_theme_variant = "Dark"
 dimensions = { columns = 92, lines = 57 }
 dynamic_padding = true
 dynamic_title = false
-padding = { x = 4, y = 0 }
+padding = { x = 5, y = 0 }
